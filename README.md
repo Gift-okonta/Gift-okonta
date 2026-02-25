@@ -1,16 +1,75 @@
-## Hi there 👋
+# Hi there, I'm Gift Okonta 👋  
 
-<!--
-**Gift-okonta/Gift-okonta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Analyst | Business Intelligence Enthusiast | SQL & Power BI Specialist**  
+📍 Based in Nigeria  
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##  About Me
+
+I am a results driven data analyst who transforms messy datasets into structured and insight focused solutions. I uncover performance gaps, translate raw data into clear narratives, and build executive ready dashboards that power smarter decision making.
+
+My work focuses on solving practical business problems using data 
+
+
+##  What I Do
+
+- Transform raw, unstructured data into clean, analysis ready datasets  
+- Write efficient SQL queries to extract meaningful insights  
+- Perform exploratory analysis to uncover trends, risks, and opportunities  
+- Build KPI-driven dashboards in Power BI  
+- Translate complex findings into clear, business focused recommendations  
+
+
+##  Technical Strengths
+
+###  SQL
+- Advanced querying using JOINs, aggregations, subqueries  
+- Revenue and trend analysis  
+- Data segmentation and performance comparison  
+
+### Power BI
+- Interactive dashboard development  
+- Custom DAX measures and KPI modeling  
+- Data modeling and transformation with Power Query  
+
+### Excel
+- Structured analysis and reporting  
+- Pivot tables, lookups, advanced formulas  
+- Data cleaning and validation  
+
+### Python (Developing)
+- Building foundational skills in pandas and NumPy  
+- Applying Python for data manipulation and automation  
+- Expanding proficiency for scalable data workflows  
+
+
+##  Analytical Philosophy
+
+- Data must answer a business question  
+- Insights must be clear and actionable  
+- Analysis must be accurate and reproducible  
+- Dashboards must communicate, not confuse  
+
+
+##  Featured Projects
+
+🔹 **Bank Customer Churn Analysis** – Identified behavioral and financial drivers of churn using segmentation and DAX modeling  
+
+🔹 **Pizza Sales Business Intelligence Dashboard** – Analyzed transactions records to uncover seasonal demand and revenue patterns  
+
+🔹 **Freelancing Earnings & Job Trend Analysis** – Evaluated marketing efficiency, platform performance, and profitability drivers  
+
+
+## Currently Focused On
+
+- Strengthening advanced SQL and DAX capabilities  
+- Expanding business intelligence expertise  
+- Developing Python proficiency for data analysis and automation  
+- Building high impact, portfolio level analytics projects  
+
+
+## 🤝 Let’s Connect
+
+🌐 LinkedIn: www.linkedin.com/in/gift-okonta
+📫 Email: okontagift506@gmail.com 
+🗂️ GitHub Projects: https://github.com/Gift-okonta
