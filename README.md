@@ -6,7 +6,7 @@
 
 ##  About Me
 
-I am a results driven data analyst who transforms messy datasets into structured and insight focused solutions. I uncover performance gaps, translate raw data into clear narratives, and build executive ready dashboards that power smarter decision making.
+I am a Data analyst with experience in data analysis, data cleaning and business intelligence, proficient in Power BI, SQL and advanced Excel for translating raw data into clear narratives, and building dashboards that help with smarter decision making. Focused on delivering measurable improvement through structured analysis and reporting
 
 My work focuses on solving practical business problems using data 
 
